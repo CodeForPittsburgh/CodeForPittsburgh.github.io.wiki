@@ -3,17 +3,20 @@ Brainstorming for the 2016 Fish Fry Map
 # The Business Logic of the original Google Map
 
 # shapes
-lunch = star shape
-no lunch = round shape
+
+* lunch = star shape
+* no lunch = round shape
 
 # colors
-church = blue color
-business = yellow color
-community org = green color
-fire dept = red color
+
+* church = blue color
+* business = yellow color
+* community org = green color
+* fire dept = red color
 
 # extras
-pierogies = the shape+color combo from above, plus an extra pierogie symbol
+
+* pierogies = the shape+color combo from above, plus an extra pierogie symbol
 
 
 # New search and symbol logic 
