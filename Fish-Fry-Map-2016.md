@@ -1,5 +1,14 @@
 Brainstorming for the 2016 Fish Fry Map
 
+to do: 
+* [ ] markers based on venue type
+* [ ] custom pop-ups
+* [ ] venue list
+* [ ] geolocation 
+* [ ] driving directions
+* [ ] find nearest (geolocation + driving directions)
+* [ ] add "when" filter: regex the "when" data from the description
+
 # The Business Logic of the original Google Map
 
 # shapes
