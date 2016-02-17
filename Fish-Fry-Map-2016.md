@@ -2,7 +2,7 @@ Brainstorming for the 2016 Fish Fry Map
 
 to do: 
 * [ ] markers based on venue type
-* [ ] custom pop-ups
+* [X] custom pop-ups
 * [ ] venue list
 * [ ] geolocation 
 * [ ] driving directions
@@ -11,19 +11,19 @@ to do:
 
 # The Business Logic of the original Google Map
 
-# shapes
+### shapes
 
 * lunch = star shape
 * no lunch = round shape
 
-# colors
+### colors
 
 * church = blue color
 * business = yellow color
 * community org = green color
 * fire dept = red color
 
-# extras
+### extras
 
 * pierogies = the shape+color combo from above, plus an extra pierogie symbol
 
